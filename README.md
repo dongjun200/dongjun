@@ -1,4 +1,4 @@
-<h1 align="center">Dong-jun Yang | 양동준</h1>
+<h1 align="center">DongJun Yang | 양동준</h1>
 
 <p align="center"><i>"Sometimes what we think is so impossible turns out to be possible after all."</i></p>
 
@@ -26,3 +26,9 @@ I am deeply interested in AI research, particularly in **Natural Language Proces
 
 * Conducting research on **Knowledge Editing** in LLMs (e.g., Circuit-Constrained Null-Space Projection).
 * Advised by Professor Seung-Hoon Na
+
+**AIF Lab** | Inha Univiersity
+*Undergraduate Research Intern | Dec. 2025 - Dec. 2026*
+
+* Conducted research on **Image-to-Code Translation** in VLMs, **NL-to-Code Translation** using MCTS.
+* Advised by Professor Doguk Kim

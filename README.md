@@ -31,4 +31,4 @@ I am deeply interested in AI research, particularly in **Natural Language Proces
 *Undergraduate Research Intern | Dec. 2024 - Dec. 2025*
 
 * Conducted research on **Image-to-Code Translation** in VLMs, **NL-to-Code Translation** using MCTS.
-* Advised by Professor DoGuk Kim
+* Advised by Professor Doguk Kim

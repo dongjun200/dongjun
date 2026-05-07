@@ -14,7 +14,7 @@ I am deeply interested in AI research, particularly in **Natural Language Proces
 
 ## 🎓 Education
 
-**Inha University** | Department of Artificial Intelligence Engineering | 
+**Inha University** | Department of Artificial Intelligence | 
 *Mar. 2021 - Aug. 2026 (Expected)*
 
 ---

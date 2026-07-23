@@ -18,7 +18,7 @@ I am deeply interested in AI research, particularly in **Natural Language Proces
 *Sep. 2026 - Aug. 2028*
 
 **Inha University** | Department of Artificial Intelligence |
-*Mar. 2021 - Aug. 2026 (Expected)*
+*Mar. 2021 - Aug. 2026*
 
 ---
 

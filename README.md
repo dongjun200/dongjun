@@ -14,7 +14,7 @@ I am deeply interested in AI research, particularly in **Natural Language Proces
 
 ## 🎓 Education
 
-**Ulsan National Institute of Science and Technology (UNIST)** | Department of Artificial Intelligence |
+**UNIST** | Department of Artificial Intelligence |
 *Sep. 2026 - Aug. 2028*
 
 **Inha University** | Department of Artificial Intelligence |

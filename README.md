@@ -14,10 +14,10 @@ I am deeply interested in AI research, particularly in **Natural Language Proces
 
 ## 🎓 Education
 
-**UNIST** | Department of Artificial Intelligence |
+**UNIST** | M.S. in Artificial Intelligence |
 *Sep. 2026 - Aug. 2028*
 
-**Inha University** | Department of Artificial Intelligence |
+**Inha University** | B.S. in Artificial Intelligence |
 *Mar. 2021 - Aug. 2026*
 
 ---

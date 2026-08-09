@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DongJun Yang — Master's student at UNIST AIGS researching NLP, knowledge editing, and large language models.">
+  <meta property="og:title" content="DongJun Yang">
+  <meta property="og:description" content="AI researcher working on NLP, knowledge editing, and large language models.">
+  <meta property="og:type" content="website">
+  <title>DongJun Yang</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #2962ff;
+      --accent-deep: #1c46c2;
+      --accent-tint: #eef2fe;
+      --accent-line: #c9d6fb;
+      --ink: #292d35;
+      --muted: #626a78;
+      --rule: #e8ebf0;
+      --surface: #f7f9fc;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 2.7rem 1.5rem 4rem;
+      color: var(--ink);
+      background: #fff;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .profile-header { margin-bottom: 2.4rem; }
+
+    h1 {
+      margin: 0 0 .25rem;
+      color: #20232a;
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -.035em;
+      line-height: 1.2;
+      text-align: center;
+    }
+
+    .subtitle {
+      margin: 0 0 1.7rem;
+      color: #596171;
+      font-size: .95rem;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .profile-body {
+      display: flex;
+      align-items: flex-start;
+      gap: 2.5rem;
+    }
+
+    .profile-aside { flex: 0 0 210px; }
+
+    .profile-photo {
+      width: 210px;
+      aspect-ratio: 1;
+      display: block;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 16px rgba(20, 40, 90, .14);
+    }
+
+    .profile-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: 1rem;
+    }
+
+    .profile-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .25rem .72rem;
+      border: 1px solid #e1e6ef;
+      border-radius: 999px;
+      color: #3d4759;
+      background: #fafbfe;
+      font-size: .88rem;
+      font-weight: 500;
+      transition: .15s ease;
+    }
+
+    .profile-links a:hover {
+      border-color: var(--accent-line);
+      color: var(--accent-deep);
+      background: var(--accent-tint);
+      text-decoration: none;
+    }
+
+    .icon {
+      width: 1em;
+      height: 1em;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 2;
+    }
+
+    .bio { flex: 1; min-width: 0; }
+    .bio p { margin: 0 0 .65rem; }
+    .bio strong { color: #171a20; }
+
+    .quote {
+      margin: 1rem 0 0;
+      padding: .65rem .9rem;
+      border-left: 3px solid var(--accent-line);
+      color: #697286;
+      background: var(--surface);
+      font-size: .88rem;
+      font-style: italic;
+    }
+
+    h2 {
+      position: relative;
+      margin: 2.65rem 0 1.1rem;
+      padding-bottom: .34rem;
+      border-bottom: 2px solid var(--rule);
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -.02em;
+    }
+
+    h2::after {
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 2.7rem;
+      height: 3px;
+      border-radius: 2px;
+      background: var(--accent);
+      content: "";
+    }
+
+    .interest-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .interest-list li {
+      padding: .35rem .8rem;
+      border: 1px solid var(--accent-line);
+      border-radius: 8px;
+      color: var(--accent-deep);
+      background: var(--accent-tint);
+      font-size: .88rem;
+      font-weight: 600;
+    }
+
+    .timeline { margin: 0; padding: 0; list-style: none; }
+
+    .timeline-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      gap: 1.35rem;
+      padding: 1rem 1.05rem;
+      border: 1px solid #e8ecf3;
+      border-radius: 12px;
+      background: #fff;
+      transition: border-color .15s ease, box-shadow .15s ease;
+    }
+
+    .timeline-item + .timeline-item { margin-top: .8rem; }
+    .timeline-item:hover { border-color: var(--accent-line); box-shadow: 0 3px 14px rgba(41, 98, 255, .07); }
+
+    .place {
+      display: flex;
+      align-items: flex-start;
+      gap: .7rem;
+      font-weight: 700;
+      color: #171a20;
+    }
+
+    .mark {
+      flex: 0 0 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      color: #fff;
+      background: var(--accent);
+      font-size: .68rem;
+      font-weight: 800;
+      letter-spacing: -.03em;
+    }
+
+    .role { color: #252a34; font-size: .94rem; font-weight: 600; }
+    .period { margin-top: .1rem; color: #8a909b; font-size: .82rem; }
+    .details { margin: .55rem 0 0; padding-left: 1.15rem; color: #596171; font-size: .9rem; }
+    .details li + li { margin-top: .15rem; }
+    .details li::marker { color: var(--accent); }
+
+    footer {
+      margin-top: 3.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      color: #9399a4;
+      font-size: .78rem;
+      text-align: center;
+    }
+
+    @media (max-width: 680px) {
+      body { padding: 2rem 1.15rem 3rem; }
+      .profile-body { flex-direction: column; gap: 1.5rem; }
+      .profile-aside { flex: none; width: 100%; }
+      .profile-photo { width: min(100%, 320px); margin: 0 auto; }
+      .profile-links { justify-content: center; }
+      .timeline-item { grid-template-columns: 1fr; gap: .65rem; }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  </svg>
+
+  <header class="profile-header">
+    <h1>DongJun Yang <span lang="ko">| 양동준</span></h1>
+    <p class="subtitle">M.S. Student · UNIST Artificial Intelligence Graduate School</p>
+    <div class="profile-body">
+      <aside class="profile-aside">
+        <img class="profile-photo" src="https://avatars.githubusercontent.com/u/167306681?v=4&amp;s=420" alt="DongJun Yang" width="210" height="210">
+        <nav class="profile-links" aria-label="Profile links">
+          <a href="https://github.com/dongjun200" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#github"></use></svg> GitHub
+          </a>
+        </nav>
+      </aside>
+      <div class="bio">
+        <p>I am a Master's student at <strong>UNIST AIGS</strong>, specializing in Natural Language Processing and Large Language Models.</p>
+        <p>My research focuses on <strong>parametric knowledge editing</strong> and the fundamental mechanisms of LLMs. I am interested in building explainable AI systems and bridging the gap between academic research and real-world NLP applications.</p>
+        <p>My background spans multilingual communication in English and Chinese, foundational model implementation, and advanced AI research.</p>
+        <blockquote class="quote">“Sometimes what we think is so impossible turns out to be possible after all.”</blockquote>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="interests">
+      <h2 id="interests">Research Interests</h2>
+      <ul class="interest-list">
+        <li>Natural Language Processing</li>
+        <li>Knowledge Editing</li>
+        <li>Large Language Models</li>
+        <li>Explainable AI</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 id="experience">Research Experience</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <div class="place"><span class="mark">UNIST</span><span>UNIST NLP Lab</span></div>
+          <div>
+            <div class="role">Undergraduate Research Intern</div>
+            <div class="period">Dec. 2025 – Aug. 2026</div>
+            <ul class="details">
+              <li>Research on knowledge editing in LLMs, including null-space constrained knowledge editing.</li>
+              <li>Advised by Prof. Seung-Hoon Na.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="place"><span class="mark">INHA</span><span>AIF Lab</span></div>
+          <div>
+            <div class="role">Undergraduate Research Intern</div>
+            <div class="period">Dec. 2024 – Dec. 2025</div>
+            <ul class="details">
+              <li>Research on image-to-code translation in VLMs and NL-to-SQL translation using MCTS.</li>
+              <li>Advised by Prof. Doguk Kim.</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <div class="place"><span class="mark">UNIST</span><span>UNIST</span></div>
+          <div>
+            <div class="role">M.S. in Artificial Intelligence</div>
+            <div class="period">Sep. 2026 – Aug. 2028</div>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="place"><span class="mark">INHA</span><span>Inha University</span></div>
+          <div>
+            <div class="role">B.S. in Artificial Intelligence</div>
+            <div class="period">Mar. 2021 – Aug. 2026</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 DongJun Yang · Built for GitHub Pages</footer>
+</body>
+</html>
